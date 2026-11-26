@@ -3,41 +3,29 @@
 Contributors: narinder-singh,satindersingh,coolplugins
 Tags: automatic translation, google translate,elementor translation, multilingual, ai translator
 Requires at least: 6.8
-Tested up to: 7.1
+Tested up to: 7.1.5
 Requires PHP: 7.2
-Stable tag: 2.2.3
+Stable tag: 2.2.4
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
-AI-powered translation for your WordPress site, fully compatible with Elementor, Gutenberg, WooCommerce, ACF, Rank Math, & Yoast SEO.
+AI-powered translation for your WordPress site, fully compatible with Elementor, Gutenberg, ACF, Rank Math, & Yoast SEO.
 
 == Description ==
 
-**Linguator – AI Auto Translate & Create Multilingual Sites** is an AI-powered translation plugin that works seamlessly with **Elementor**, **Gutenberg**, the **Classic Editor**, **WooCommerce**, **ACF**, **Rank Math**, **Yoast SEO**, helping you create multilingual websites in just a few clicks without any complex setup.
+**Linguator – AI Auto Translate & Create Multilingual Sites** is an AI-powered translation plugin that works seamlessly with **Elementor**, **Gutenberg**, the **Classic Editor**, **ACF**, **Rank Math**, **Yoast SEO**, helping you create multilingual websites in just a few clicks without any complex setup.
 
 https://youtu.be/TNSWCCmHQPg?si=LQXRkszBIFPMG9vg
 
 Automatically translate your **posts**, **pages**, **menus**, **categories**, **custom post types**, **media**, and **SEO data** using AI, and refine translations manually when needed, all from your WordPress dashboard.
 
-[Upgrade to Linguator Pro](https://linguator.com/pricing/?utm_source=twlmat_plugin&utm_medium=readme&utm_campaign=get_pro&utm_content=top_description)
-
-* **Multilingual Site Scan:** Scan your WordPress website to identify missing translations, outdated content, 404 errors, broken URLs, multilingual configuration, and more issues.
-
-* **Untranslated Content Inspector:** Find pages or posts content that still needs translation directly from the frontend.
-
-* **Issue Severity & Status:** Organize scan results into Critical, Warning, Passed, and Ignored categories to quickly prioritize issues and track resolved checks.
-
-* **Elementor Translation Checks:** Detect multilingual issues in Elementor headers, footers, templates, and display conditions that could cause incorrect templates to appear on translated pages.
-
-* **Privacy-Friendly Site Inspection:** Linguator Pro performs its core site checks within your WordPress installation without sending website content to external services for inspection.
+[Check Live Demo](https://wordpress.org/plugins/translate-words/?preview=1) | [Learn more](https://linguator.com/?utm_source=twlmat_plugin&utm_medium=readme&utm_campaign=view_plugin&utm_content=learn_more) | [Buy Pro](https://linguator.com/pricing/?utm_source=twlmat_plugin&utm_medium=readme&utm_campaign=get_pro&utm_content=buy_pro)
 
 ### Compatible With Popular WordPress Plugins?
 
-Linguator is fully compatible with popular WordPress editors and plugins, including **Elementor**, **Gutenberg**, **WooCommerce**, **ACF**, **Rank Math**, and **Yoast SEO**, so you can generate high-quality translations without external API keys or subscriptions using **Chrome’s built-in AI** and **Google Translate**, directly from WordPress.
+Linguator is fully compatible with popular WordPress editors and plugins, including **Elementor**, **Gutenberg**, **ACF**, **Rank Math**, and **Yoast SEO**, so you can generate high-quality translations using **Chrome’s built-in AI**, **Google Translate** and **Google Gemini**, directly from WordPress.
 
 https://youtu.be/20MbjUb6AnM?si=-1qipV1fFH89KtgT
-
-[Check Live Demo](https://wordpress.org/plugins/translate-words/?preview=1) | [Learn more](https://linguator.com/?utm_source=twlmat_plugin&utm_medium=readme&utm_campaign=view_plugin&utm_content=learn_more) 
 
 ### AI Translation Made Easy for WordPress 
 * **Easy to install and use:** Linguator is quick to install and beginner-friendly, allowing you to get started in minutes. Simply install the plugin, run the setup wizard, select your languages, and start translating. No coding required.
@@ -63,8 +51,6 @@ https://youtu.be/20MbjUb6AnM?si=-1qipV1fFH89KtgT
 
 * **Language Switcher:** Add a language switcher to your site with multiple display options, including Classic, Block-based, and Elementor widget styles, to easily switch languages.
 
-* **WooCommerce Translation:** Translate WooCommerce product titles, descriptions, categories, and other customer-facing content. 
-
 * **ACF & Custom Fields Support:** Translate content stored in Advanced Custom Fields (ACF) and other WordPress custom fields while keeping the original field structure intact.
 
 * **Custom Post Type Translation:** Translate custom post types created by themes or plugins, including portfolios, services, testimonials, listings, and other custom content.
@@ -72,6 +58,28 @@ https://youtu.be/20MbjUb6AnM?si=-1qipV1fFH89KtgT
 * **SEO Plugin Compatibility:** Linguator works with Rank Math SEO and Yoast SEO, allowing you to translate supported SEO titles, meta descriptions, and other SEO data for each language.
 
 * **Google Gemini AI Integration:**  Translate your website using advanced Google Gemini AI technology with better context and natural language accuracy. (available for WordPress 7.0+).
+
+### Upgrade to Pro
+
+* **WooCommerce Translation Support:** Translate WooCommerce products, variations, attributes, and manage your multilingual online store more easily.
+
+* **ChatGPT Translation Provider:** Connect your ChatGPT account to translate website content using AI without configuring a separate OpenAI API key.
+
+* **AI Tools & MCP Integration:** Connect Linguator with compatible AI tools through MCP integration to simplify translation workflows.
+
+* **Multilingual URL Management:** Keep the same URL slug across languages or translate base URLs for better control over your multilingual website structure.
+
+* **Elementor Translation Checks:** Identify multilingual issues in Elementor headers, footers, templates, and display conditions.
+
+* **Multilingual Site Scan:** Scan your WordPress website to identify missing translations, outdated content, 404 errors, broken URLs, and more multilingual configuration issues.
+
+* **Advanced Site Scan Checks:** Detect translation issues in WooCommerce content, taxonomy terms, Elementor layouts, and navigation menu links.
+
+* **Issue Severity & Status:** Organize scan results into Critical, Warning, Passed, and Ignored categories to prioritize translation issues.
+
+* **Frontend Untranslated Inspector:** Find untranslated content directly on your website's frontend, making it easier to identify and fix missing translations.
+
+* **Privacy-Friendly Site Inspection:** Run core site checks within your WordPress installation without sending website content to external services for inspection.
 
 **Trusted by 80,000+ users worldwide** - Linguator is built by experts in AI translation  the same team behind [**LocoAI – Auto Translate for Loco Translate**](https://wordpress.org/plugins/automatic-translator-addon-for-loco-translate).
 With [**580+ five-star reviews**](https://wordpress.org/plugins/automatic-translator-addon-for-loco-translate/#reviews), our plugins are proven to deliver quality and user satisfaction.
@@ -140,6 +148,17 @@ That's it! The setup configuration has been successfully completed. You can now 
 
 == Frequently Asked Questions ==
 
+= Why Use Linguator? =
+* **Simple and Familiar Interface** – Built with WordPress standards in mind, Linguator feels natural and easy to use, even for beginners.
+* **AI Power Without Extra Cost** – Leverage AI translation features for free — no need to pay for costly external AI credits.
+* **No Monthly Fees or SaaS Dependency** – Linguator runs fully inside WordPress — once installed, it’s yours! No external API or subscription required.
+* **Fully Compatible with Elementor & Gutenberg** – Translate visually designed pages effortlessly without breaking layouts.
+* **Save Time with AI-Powered Translation** – Instantly translate your posts, pages, and menus using advanced AI translation technology.
+* **Reach a Global Audience** – Translate your content into multiple languages and expand your website’s reach worldwide.
+* **Build Trust with Localized Content** – Speak to visitors in their own language to increase engagement and conversions.
+* **SEO-Optimized for Multilingual Sites** – Generate search-friendly URLs for every language to improve visibility in Google.
+* **Lightweight & Optimized for Speed** – Linguator is built with performance in mind and doesn’t slow down your pages or website loading time.
+
 = How long does it take to translate my first page? =
 With our AI-powered engine, you can translate a standard page or post in under 10 seconds.
 
@@ -157,9 +176,6 @@ Linguator supports all languages that WordPress supports, including RTL language
 
 = Is it compatible with all WordPress themes? =
 Yes, Linguator is designed to work with any properly coded WordPress theme.
-
-= Does Linguator support WooCommerce? =
-Yes. Linguator can translate WooCommerce product titles, descriptions, categories, and other customer-facing content. Inventory information such as stock quantity is not translated.
 
 = Can I translate ACF custom fields with Linguator? =
 Yes. Linguator supports Advanced Custom Fields (ACF) and can translate supported content stored inside custom fields while keeping the field structure unchanged.
@@ -186,13 +202,26 @@ Yes. Linguator includes an option to automatically detect the visitor's browser 
 There is no limit. You can add as many languages as you want to your website using Linguator.
 
 = What is the difference between Linguator Free and Pro? =
-Linguator Free helps you create multilingual WordPress websites using AI translation, bulk translation, language switchers, and multilingual SEO features. Linguator Pro adds advanced site scanning, translation inspection, and issue detection tools to help you maintain your multilingual website.
+Linguator Free lets you create multilingual WordPress websites with advanced AI translators, bulk translation, language switchers, and multilingual SEO features.
+Linguator Pro adds advanced Multilingual Site Scan, Frontend Untranslated Inspector, WooCommerce translation support, ChatGPT translation without a separate API key, MCP integration, and additional multilingual URL management options. These features help you translate, manage, and maintain your multilingual website more efficiently.
 
 = Can Linguator Pro find missing translations on my website? =
 Yes. Linguator Pro scans your website to identify posts, pages, and other supported content that haven't been translated into your selected languages, helping you find translation gaps without manually checking every page.
 
 = Can Linguator Pro detect multilingual SEO issues? =
 Yes. Linguator Pro checks supported language-specific URLs and multilingual configurations to help identify potential issues that could affect how search engines understand your translated website.
+
+= Does Linguator support WooCommerce translations? =
+WooCommerce translation is supported in Linguator Pro. It allows you to translate products, product variations, and attributes into different languages.
+
+= How does the Frontend Untranslated Inspector work? =
+The Frontend Untranslated Inspector in Linguator Pro helps you identify content that has not been translated directly from your website's frontend. This makes it easier to locate missing translations while browsing your pages.
+
+= Can I translate my WordPress website using ChatGPT without an API key? =
+Yes. Linguator Pro supports ChatGPT account sign-in, allowing you to connect a supported ChatGPT account and use it for AI-powered translation without configuring a separate OpenAI API key.
+
+= What is MCP integration in Linguator Pro? =
+Linguator Pro includes an AI Tools tab with Model Context Protocol (MCP) integration. It allows compatible AI assistants and development tools to connect with supported Linguator functionality for multilingual website management.
 
 = Transition Notice =
 Translate Words is now maintained by [Cool Plugins](https://profiles.wordpress.org/coolplugins/) and will gradually evolve into our modern AI multilingual plugin, Linguator AI.
@@ -204,20 +233,12 @@ You are not required to take immediate action. Your website will continue workin
 = How can I report security bugs? =
 You can report security bugs through the Patchstack Vulnerability Disclosure Program. The Patchstack team help validate, triage and handle any security vulnerabilities. [Report a security vulnerability.]( https://patchstack.com/database/vdp/a1445575-35c8-4414-a9f7-55ab64f28711 )
 
-= Why Use Linguator? =
-* **Simple and Familiar Interface** – Built with WordPress standards in mind, Linguator feels natural and easy to use, even for beginners.
-* **AI Power Without Extra Cost** – Leverage AI translation features for free — no need to pay for costly external AI credits.
-* **No Monthly Fees or SaaS Dependency** – Linguator runs fully inside WordPress — once installed, it’s yours! No external API or subscription required.
-* **Fully Compatible with Elementor & Gutenberg** – Translate visually designed pages effortlessly without breaking layouts.
-* **Save Time with AI-Powered Translation** – Instantly translate your posts, pages, and menus using advanced AI translation technology.
-* **Reach a Global Audience** – Translate your content into multiple languages and expand your website’s reach worldwide.
-* **Build Trust with Localized Content** – Speak to visitors in their own language to increase engagement and conversions.
-* **SEO-Optimized for Multilingual Sites** – Generate search-friendly URLs for every language to improve visibility in Google.
-* **Lightweight & Optimized for Speed** – Linguator is built with performance in mind and doesn’t slow down your pages or website loading time.
-
 **Legacy Version:** If you need the previous implementation of Translate Words, you can download the legacy code that was removed in version 2.1.10 from our [GitHub repository](https://github.com/CoolPluginsTeam/translate-words/tree/translate-words-legacy).
 
 == Changelog ==
+
+= Version 2.2.4 | 26 November 2026 =
+* **Fixed:** Improved URL handling in the Language Switcher block to prevent unintended shortcode execution.
 
 = Version 2.2.3 | 17 November 2026 =
 * Added: Test Connection button for AI providers.
